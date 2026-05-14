@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build
+build/
+dist/
+*.spec
+
+# VS Code
+.vscode/
+
+# Ambiente virtual
+venv/
+.env/
+
+# Sistema
+.DS_Store
+Thumbs.db
